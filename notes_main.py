@@ -46,7 +46,8 @@ setting_tag = QVBoxLayout()
 settings_tag_buttons = QHBoxLayout()
 
 
-# Заполнение слоев
+# Заполнение слоев #2
+
 main_layout.addWidget(note_info_widget)
 settings_note_buttons.addWidget(create_note_widget)
 settings_note_buttons.addWidget(delete_note_widget)
